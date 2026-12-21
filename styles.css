@@ -101,7 +101,6 @@ body {
 
 .row-name-gender { grid-template-columns: 1fr auto; }
 .row-phone {
-  position: relative;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: baseline;
   gap: 8px;
@@ -112,13 +111,14 @@ body {
   align-items: baseline;
 }
 .row-phone .field-line:last-child {
+  position: relative;
   border-bottom-color: transparent;
 }
 
-.row-phone::after {
+.row-phone .field-line:last-child::after {
   position: absolute;
   inset-inline: 0;
-  bottom: -2px;
+  bottom: -3px;
   height: 1px;
   background: #cccccc;
   content: "";
