@@ -307,20 +307,29 @@ html[lang="es"] label .hint {
 .hidden { display: none !important; }
 
 .success-panel {
-  text-align: center;
-  padding: 3rem 0;
+  padding: 1.75rem 0 3rem;
+  text-align: start;
 }
 
 .success-check {
-  width: 45px;
-  height: 45px;
-  margin: 0 auto 1.5rem;
   display: block;
+  width: 36px;
+  height: 36px;
+  margin: 0 0 1.5rem;
+}
+
+.success-title {
+  margin: 0 0 12px;
+  color: #111111;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.25;
 }
 
 .success-panel p {
-  font-size: 11px;
-  letter-spacing: 0.5px;
+  margin: 0;
   color: #111111;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.4;
 }
+
