@@ -100,7 +100,16 @@ body {
 }
 
 .row-name-gender { grid-template-columns: 1fr auto; }
-.row-phone { grid-template-columns: auto 1fr; gap: 8px; }
+.row-phone {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+}
+
+.row-phone .field-line {
+  display: flex;
+  align-items: baseline;
+}
 .row-phone .field-line:last-child {
   position: relative;
   border-bottom-color: transparent;
@@ -174,8 +183,6 @@ html[lang="es"] label .hint {
 
 .country-code-line {
   border-bottom: none;
-  display: flex;
-  align-items: baseline;
   gap: 0.3em;
   padding-bottom: 0;
 }
