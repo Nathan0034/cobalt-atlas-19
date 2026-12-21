@@ -109,7 +109,7 @@ body {
 .row-phone .field-line:last-child::after {
   position: absolute;
   inset-inline: 0;
-  bottom: -4px;
+  bottom: -3px;
   height: 1px;
   background: #cccccc;
   content: "";
