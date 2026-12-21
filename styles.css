@@ -19,7 +19,7 @@ body {
   max-width: 500px;
   background: #ffffff;
   border: 1px solid #000000;
-  padding: 2.5rem clamp(2.75rem, calc(10vw + 10px), 3.625rem) 3.25rem;
+  padding: 2.5rem clamp(2.75rem, calc(10vw + 10px), 3.125rem) 3.25rem;
 }
 
 .lang-row {
