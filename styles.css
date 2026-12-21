@@ -101,7 +101,20 @@ body {
 
 .row-name-gender { grid-template-columns: 1fr auto; }
 .row-phone { grid-template-columns: auto 1fr; gap: 8px; }
-.row-phone .field-line:last-child { border-bottom: 1px solid #cccccc; }
+.row-phone .field-line:last-child {
+  position: relative;
+  border-bottom-color: transparent;
+}
+
+.row-phone .field-line:last-child::after {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -4px;
+  height: 1px;
+  background: #cccccc;
+  content: "";
+  pointer-events: none;
+}
 .row-birth { grid-template-columns: 1.2fr 1fr 1fr; }
 .row-address { grid-template-columns: 1fr 1fr; margin-bottom: 12px; }
 
